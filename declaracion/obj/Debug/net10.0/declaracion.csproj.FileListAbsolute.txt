@@ -1,0 +1,14 @@
+C:\Users\Alexa\Desktop\Universidad unidades\declaracion\bin\Debug\net10.0\declaracion.exe
+C:\Users\Alexa\Desktop\Universidad unidades\declaracion\bin\Debug\net10.0\declaracion.deps.json
+C:\Users\Alexa\Desktop\Universidad unidades\declaracion\bin\Debug\net10.0\declaracion.runtimeconfig.json
+C:\Users\Alexa\Desktop\Universidad unidades\declaracion\bin\Debug\net10.0\declaracion.dll
+C:\Users\Alexa\Desktop\Universidad unidades\declaracion\bin\Debug\net10.0\declaracion.pdb
+C:\Users\Alexa\Desktop\Universidad unidades\declaracion\obj\Debug\net10.0\declaracion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alexa\Desktop\Universidad unidades\declaracion\obj\Debug\net10.0\declaracion.AssemblyInfoInputs.cache
+C:\Users\Alexa\Desktop\Universidad unidades\declaracion\obj\Debug\net10.0\declaracion.AssemblyInfo.cs
+C:\Users\Alexa\Desktop\Universidad unidades\declaracion\obj\Debug\net10.0\declaracion.csproj.CoreCompileInputs.cache
+C:\Users\Alexa\Desktop\Universidad unidades\declaracion\obj\Debug\net10.0\declaracion.dll
+C:\Users\Alexa\Desktop\Universidad unidades\declaracion\obj\Debug\net10.0\refint\declaracion.dll
+C:\Users\Alexa\Desktop\Universidad unidades\declaracion\obj\Debug\net10.0\declaracion.pdb
+C:\Users\Alexa\Desktop\Universidad unidades\declaracion\obj\Debug\net10.0\declaracion.genruntimeconfig.cache
+C:\Users\Alexa\Desktop\Universidad unidades\declaracion\obj\Debug\net10.0\ref\declaracion.dll
